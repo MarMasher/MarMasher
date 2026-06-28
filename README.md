@@ -2,14 +2,14 @@
 
 **AI Agentic Open-Source Engineer** 
 
-I’m a software engineer who loves exploring the messy, fascinating world of artificial intelligence and autonomous agents. I spend most of my time figuring out how to make AI runtimes safer and more robust, and I'm currently diving deep into building and fine-tuning better open-source models. 
+I’m a 10th-grade student and software engineer who loves exploring the messy, fascinating world of artificial intelligence and autonomous agents. I spend most of my time figuring out how to make AI runtimes safer and more robust, and I'm currently diving deep into building and fine-tuning better open-source models. 
 
 For me, code is about solving real problems—whether that’s stopping an AI from accidentally spending your entire API budget or figuring out a cleaner way to parse ASTs.
 
 ---
 
 ### 💼 Currently Looking for Internships!
-I am actively seeking software engineering internships where I can contribute to exciting projects, learn from smart people, and build things that actually matter. If your team works with AI, tooling, or backend infrastructure, I'd love to chat!
+Even though I'm currently in 10th grade, I am actively seeking software engineering internships where I can contribute to real-world projects, learn from smart people, and build things that actually matter. If your team works with AI, tooling, or backend infrastructure, I'd love to chat and show you what I can build!
 
 ---
 
