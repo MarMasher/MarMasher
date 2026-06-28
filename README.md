@@ -2,7 +2,14 @@
 
 **AI Agentic Open-Source Engineer** 
 
-I am a software engineer focused on the intersection of artificial intelligence, autonomous agents, and open-source ecosystems. I specialize in building robust tooling for AI runtimes and am currently exploring ways to build and fine-tune better open-source models.
+I’m a software engineer who loves exploring the messy, fascinating world of artificial intelligence and autonomous agents. I spend most of my time figuring out how to make AI runtimes safer and more robust, and I'm currently diving deep into building and fine-tuning better open-source models. 
+
+For me, code is about solving real problems—whether that’s stopping an AI from accidentally spending your entire API budget or figuring out a cleaner way to parse ASTs.
+
+---
+
+### 💼 Currently Looking for Internships!
+I am actively seeking software engineering internships where I can contribute to exciting projects, learn from smart people, and build things that actually matter. If your team works with AI, tooling, or backend infrastructure, I'd love to chat!
 
 ---
 
@@ -16,12 +23,12 @@ I am a software engineer focused on the intersection of artificial intelligence,
 ### 🚀 Featured Open-Source Work
 
 * **[Agent Circuit Breaker (acb)](https://github.com/MarMasher/agent-circuit-breaker)**  
-  A strictly-typed, zero-dependency safety gateway for AI agent loops. It prevents runaway behaviors using a 3-state machine protected by velocity, budget, and code-execution (AST) guards.
+  Ever had an AI loop run infinitely and drain your OpenAI credits? Yeah, me too. I built `acb` as a strictly-typed, zero-dependency safety gateway for AI agent loops. It intercepts runaway behaviors using a 3-state machine protected by velocity limiters, budget caps, and code-execution (AST) guards.
 
 ---
 
 ### 📫 Let's Connect
-Whether you want to collaborate on open-source models, talk about agentic architectures, or just say hi—feel free to reach out!
+Whether you want to talk about internship opportunities, collaborate on an open-source model, or just chat about where agentic AI is heading next, my inbox is always open.
 
 * **Email:** [narendraagrawal80189@gmail.com](mailto:narendraagrawal80189@gmail.com)
 
